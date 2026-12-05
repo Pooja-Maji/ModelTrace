@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    container_name: modeltrace-backend
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_PATH: /app/data/modeltrace.db
+      CORS_ORIGINS: http://localhost:5173
+    volumes:
+      - modeltrace_data:/app/data
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: modeltrace-frontend
+    ports:
+      - "5173:5173"
+    environment:
+      VITE_API_URL: http://localhost:8000
+    depends_on:
+      - backend
+
+volumes:
+  modeltrace_data:
