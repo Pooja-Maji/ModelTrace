@@ -1,0 +1,47 @@
+{
+  "template_id": "react-node-postgres-monolith",
+  "name": "React + Node.js + PostgreSQL Monolith",
+  "version": "1.0.0",
+  "description": "Full-stack web application starter with React frontend and Node.js backend",
+  "category": "web_application",
+  "tech_stack": {
+    "frontend": ["React", "TypeScript"],
+    "backend": ["Node.js", "Express"],
+    "database": ["PostgreSQL"],
+    "deployment": ["Docker"]
+  },
+  "features": [
+    "authentication",
+    "rest_api",
+    "database_migrations",
+    "docker",
+    "ci_cd"
+  ],
+  "cloud_support": ["aws", "azure", "gcp"],
+  "architecture_patterns": ["monolith", "mvc", "rest"],
+  "complexity": "medium",
+  "use_cases": [
+    "web_application",
+    "saas_starter",
+    "full_stack_app"
+  ],
+  "matching_keywords": [
+    "react",
+    "node",
+    "postgres",
+    "monolith",
+    "full-stack",
+    "web app",
+    "express"
+  ],
+  "matching_requirements": {
+    "application_type": ["web_app", "full_stack"],
+    "frontend_frameworks": ["react"],
+    "backend_frameworks": ["express", "node"],
+    "databases": ["postgresql", "postgres"],
+    "patterns": ["rest", "mvc"]
+  },
+  "template_path": "golden_repos/react-node-postgres-monolith",
+  "created_at": "2025-11-25",
+  "updated_at": "2025-11-25"
+}

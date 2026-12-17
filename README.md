@@ -1,0 +1,1 @@
+# Config Layer\n\nThis is the config layer of the React-Node-Postgres monolith. It contains configuration files and environment variables needed to run the application.\n

@@ -1,0 +1,1 @@
+{\n  "name": "config",\n  "version": "1.0.0",\n  "main": "index.js",\n  "scripts": {\n    "start": "node index.js",\n    "test": "echo 'No tests specified' && exit 0"\n  },\n  "dependencies": {\n    "dotenv": "^10.0.0"\n  },\n  "devDependencies": {\n    "typescript": "^4.0.0"\n  },\n  "license": "MIT"\n}
